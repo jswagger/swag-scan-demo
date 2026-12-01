@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import {
   FLAT_SHIPPING_CENTS,
   applyDiscount,
+  couponPercent,
   orderTotalCents,
   shippingCents,
   subtotalCents,
@@ -32,4 +33,9 @@ test("shipping is charged below the threshold and free above it", () => {
 test("order total adds shipping after discount", () => {
   assert.equal(orderTotalCents(items, 0), 3000 + FLAT_SHIPPING_CENTS);
   assert.equal(orderTotalCents([{ sku: "C", unitPriceCents: 6000, quantity: 1 }], 0), 6000);
+});
+
+test("coupon codes map to discounts", () => {
+  assert.equal(couponPercent("welcome10"), 10);
+  assert.equal(couponPercent("nope"), 0);
 });
