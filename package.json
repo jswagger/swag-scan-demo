@@ -1,0 +1,12 @@
+{
+  "name": "swag-scan-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A tiny order desk used to demo Swag Scan. Zero dependencies.",
+  "scripts": {
+    "test": "node --test \"test/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT"
+}
