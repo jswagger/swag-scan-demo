@@ -30,4 +30,3 @@ Run 1 missed the cleanup item (#4). The Inspector had no leads for the TypeScrip
 ## Notes
 
 - Severity can differ between runs. SQL injection was Critical in run 1 and a design issue in run 2, and the empty-list divide moved the other way. What matters is that each issue is flagged.
-- `docs/RESULTS.md` is excluded from the scan by the `scan.exclude` setting, so this file does not affect the results.
