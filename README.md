@@ -15,13 +15,21 @@ A tiny TypeScript order desk built to demo [Swag Scan](https://github.com/jswagg
    git switch demo/seeded-issues
    ```
 
-3. Open the folder in Claude Code and run:
+3. Open the folder in Claude Code and set the target branch to `main`:
+
+   ```
+   /swag-scan:config
+   ```
+
+   Swag Scan compares your branch against a saved target branch. If you have used Swag Scan elsewhere, yours may be set to something else (such as `test`), and this repo has no branch with that name.
+
+4. Run the review:
 
    ```
    /swag-scan:run
    ```
 
-4. When the report is ready, compare it with [ANSWER_KEY.md](ANSWER_KEY.md).
+5. When the report is ready, compare it with [ANSWER_KEY.md](ANSWER_KEY.md).
 
 > Want an unbiased run? Don't open the answer key until after the scan.
 
